@@ -1,6 +1,6 @@
-- [ ] http://github.com/ecohealthalliance/HP3
-- [ ] https://github.com/benmarwick/mjbtramp
-- [ ] https://github.com/benmarwick/ktc11
+- [x] http://github.com/ecohealthalliance/HP3
+- [x] https://github.com/benmarwick/mjbtramp
+- [x] https://github.com/benmarwick/ktc11
 - [ ] https://github.com/benmarwick/Pleistocene-aged-stone-artefacts-from-Jerimalai--East-Timor
 - [ ] https://github.com/benmarwick/1989-excavation-report-Madjebebe
 - [ ] https://github.com/benmarwick/Rocks-and-burials-at-Madjebebe
